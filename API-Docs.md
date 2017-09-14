@@ -1,11 +1,11 @@
 Initializing Parse:
-
-    let configuration = ParseClientConfiguration { (configuration) -> Void in
-      configuration.server = "http://localhost:1337/" // URL to your parse server
-      configuration.applicationId = "maestroBackend" // your application ID
-      configuration.clientKey = "qwertyuiop" // supposed to be secret, will change later and remove from github
-    }
-
+``swift
+let configuration = ParseClientConfiguration { (configuration) -> Void in
+    configuration.server = "http://localhost:1337/" // URL to your parse server
+    configuration.applicationId = "maestroBackend" // your application ID
+    configuration.clientKey = "qwertyuiop" // supposed to be secret, will change later and remove from github
+}
+``
     
 
 Relevant functions:
