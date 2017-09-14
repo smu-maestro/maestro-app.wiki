@@ -60,8 +60,8 @@ An answer object has the following attributes:
 - answer: string (the text of the answer)
 - correct: boolean (whether or not the answer is right)
 
-Here is an example lesson in JSON: 
-```json
+Here is an example lesson: 
+```
 { title: 'Lesson 2',
   number: '2',
   content: 
@@ -95,7 +95,7 @@ Here is an example lesson in JSON:
 
 Since answers show up as arrays here, here's what an answer array looks like:
 
-```json
+```
 [ { answer: 'Whole note', correct: false },
   { answer: 'Half note', correct: false },
   { answer: 'Quarter note', correct: true },
