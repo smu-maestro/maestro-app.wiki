@@ -14,21 +14,22 @@ Relevant functions:
 
 Ex (hopefully this is actual Swift):
 
-    let query = new PFQuery(className: "lesson")
-    query.findObjectsInBackgroundWithBlock {
-        (objects: [PFObject]?, error: NSError?) -> Void in
-        if(error != nil) {
+```swift
+let query = new PFQuery(className: "lesson")
+query.findObjectsInBackgroundWithBlock { (objects: [PFObject]?, error: NSError?) -> Void in
+    if(error != nil) {
             print("Error: \(error!) \(error!.userInfo)")
-        }else{
-            if let objects = objects {
-                for object in objects {
-                    print("ObjectId: " + object.id)
-                    let title = object.objectForKey("title")
-                    print("Title: " + title) 
-                }
+    } else {
+        if let objects = objects {
+            for object in objects {
+                print("ObjectId: " + object.id)
+                let title = object.objectForKey("title")
+                print("Title: " + title) 
             }
         }
     }
+}
+```
 
 - [Fetch object by ObjectId](http://parseplatform.org/Parse-SDK-iOS-OSX/api/Classes/PFQuery.html#/c:objc(cs)PFQuery(im)getObjectInBackgroundWithId:)
 
