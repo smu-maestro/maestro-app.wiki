@@ -18,3 +18,7 @@ user.signUpInBackgroundWithBlock {
   }
 }
 ```
+
+# Logging In
+
+You're on your own for this one. The docs are too shitty for my lack of Swift knowledge.
